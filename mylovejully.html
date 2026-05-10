@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everything Nikky</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+    }
+
+    header {
+      background: hsl(261, 86%, 28%);
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+     .pcolor{
+      color:blue;
+       
+     }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0;
+    }
+
+    .product-card button {
+      background: hsl(261, 86%, 28%);
+      background: ;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 20px;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table, th, td {
+      border: 1px solid white;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Everything Nikky</h1>
+  <p>Your one-stop shop for cakes, snacks & fashion items</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Shop</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+  <h2 class="pcolor">Our Products</h2>
+
+  <div class="products">
+
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200" alt="Cake">
+      <h3>Cakes</h3>
+      <p>Delicious custom cakes</p>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200" alt="Chinchin">
+      <h3>Chinchin</h3>
+      <p>Crispy tasty snack</p>
+      <button>Buy Now</button>
+    </div>
+
+  
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200" alt="Perfume">
+      <h3>Perfumes</h3>
+      <p>Luxury fragrances</p>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200" alt="Watch">
+      <h3>Wrist Watches</h3>
+      <p>Stylish timepieces</p>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200" alt="Chains">
+      <h3>Chains</h3>
+      <p>Trendy accessories</p>
+      <button>Buy Now</button>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <h2>About Everything Nikky</h2>
+
+  <table>
+    <tr>
+      <th>Category</th>
+      <th>Details</th>
+    </tr>
+    <tr>
+      <td>Brand Name</td>
+      <td>Everything Nikky</td>
+    </tr>
+    <tr>
+      <td>What We Sell</td>
+      <td>Cakes, Chinchin, Perfumes, Watches, Chains</td>
+    </tr>
+    <tr>
+      <td>Mission</td>
+      <td>Deliver quality products with style and taste</td>
+    </tr>
+    <tr>
+      <td>Contact</td>
+      <td>09016478172</td>
+    </tr>
+  </table>
+
+</footer>
+
+</body>
+</html>
